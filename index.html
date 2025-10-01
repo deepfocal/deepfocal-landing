@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepfocal | Turn User Feedback Into Product Strategy</title>
+    <meta name="description" content="Deepfocal is the AI platform that transforms scattered customer reviews into a clear, actionable dashboard. Stop guessing and start building what your customers truly want.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --background: #FFFFFF;
+            --text-primary: #1a202c;
+            --text-secondary: #4a5568;
+            --accent: #2563EB;
+            --border-color: #e2e8f0;
+            --section-bg: #f7fafc;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background-color: var(--background); color: var(--text-primary); line-height: 1.6; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        section { padding: 80px 0; }
+        h1, h2, h3 { line-height: 1.2; margin-bottom: 20px; font-weight: 700; }
+        h1 { font-size: 3.5rem; }
+        h2 { font-size: 2.5rem; text-align: center; }
+        h3 { font-size: 1.5rem; }
+        p { color: var(--text-secondary); margin-bottom: 20px; font-size: 1.1rem; }
+        .sub-heading { max-width: 600px; margin: 0 auto 60px auto; text-align: center; font-size: 1.1rem; }
+        .header { padding: 20px 0; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; }
+        .logo img { max-height: 50px; }
+        .btn { display: inline-block; padding: 12px 24px; font-size: 1rem; font-weight: 600; text-decoration: none; color: #fff; background-color: var(--accent); border: none; border-radius: 8px; cursor: pointer; transition: background-color 0.2s ease; }
+        .btn:hover { background-color: #1D4ED8; }
+        
+        /* Hero Section Styles */
+        .hero { text-align: center; padding-top: 60px; padding-bottom: 80px; }
+        .hero h1 { max-width: 800px; margin: 0 auto 20px auto; }
+        .hero .sub-headline { font-size: 1.2rem; max-width: 600px; margin: 0 auto 30px auto; }
+        .hero-image-wrapper {
+            margin-top: 60px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+        }
+        .hero-image-wrapper img {
+            width: 100%;
+            display: block;
+        }
+
+        /* Features Section Styles */
+        #features { background-color: var(--section-bg); }
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            margin-bottom: 80px;
+        }
+        .feature-item:last-child { margin-bottom: 0; }
+        .feature-item .feature-text { flex: 1; }
+        .feature-item .feature-image { flex: 1; }
+        .feature-item .feature-image img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border: 1px solid var(--border-color);
+        }
+        /* Alternating layout */
+        .feature-item:nth-child(even) { flex-direction: row-reverse; }
+
+        /* CTA & Footer Styles */
+        #final-cta { text-align: center; }
+        #final-cta h2 { font-size: 2.8rem; }
+        .waitlist-form { display: flex; justify-content: center; gap: 10px; max-width: 500px; margin: 30px auto 0 auto; }
+        .waitlist-form input { width: 100%; padding: 14px; font-size: 1rem; border: 1px solid var(--border-color); border-radius: 8px; }
+        .footer { padding: 40px 0; text-align: center; color: var(--text-secondary); border-top: 1px solid var(--border-color); }
+        
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            h3 { font-size: 1.25rem; }
+            p { font-size: 1rem; }
+            .feature-item, .feature-item:nth-child(even) {
+                flex-direction: column;
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo"><img src="logo-full.png" alt="Deepfocal Logo"></a>
+                <a href="#final-cta" class="btn">Request Early Access</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Turn user feedback into product strategy.</h1>
+                <p class="sub-headline">Deepfocal is the AI platform for product teams to stop guessing and start building what customers are actually asking for. We turn scattered feedback into your clearest guide for growth.</p>
+                <a href="#final-cta" class="btn">Request Early Access</a>
+                <div class="hero-image-wrapper">
+                    <img src="hero-dashboard.png" alt="Deepfocal main dashboard showing sentiment analysis and strategic performance">
+                </div>
+            </div>
+        </section>
+
+        <section id="features">
+            <div class="container">
+                <h2>Go from noisy data to clear decisions</h2>
+                <p class="sub-heading">Deepfocal surfaces the insights you need to build a better product, faster.</p>
+                
+                <div class="feature-item">
+                    <div class="feature-text">
+                        <h3>Track Market Sentiment Over Time</h3>
+                        <p>See how sentiment trends change after each new release to measure the real impact of your work. Correlate product updates to user satisfaction and prove the success of your roadmap.</p>
+                    </div>
+                    <div class="feature-image">
+                        <img src="feature-sentiment-trend.png" alt="Chart showing positive and negative sentiment trending over time">
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-text">
+                        <h3>Identify Pain Points with Real Proof</h3>
+                        <p>Instantly surface the most common bugs and UI frustrations. Go beyond numbers with the actual user quotes you need to understand the "why" behind the data and build empathy with your users.</p>
+                    </div>
+                    <div class="feature-image">
+                        <img src="feature-pain-points.png" alt="Screenshot showing the 'Sync Issues' pain point with real user quotes">
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-text">
+                        <h3>Benchmark Against Your Competition</h3>
+                        <p>Get an at-a-glance view of your competitor's performance. See a side-by-side analysis of their sentiment and review mix to find their weaknesses and your strategic opportunities.</p>
+                    </div>
+                    <div class="feature-image">
+                        <img src="feature-competitor-analysis.png" alt="Table comparing Momentum (Your App) against TaskFlow (Competitor)">
+                    </div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-text">
+                        <h3>Quantify Your Strategic Performance</h3>
+                        <p>Go beyond sentiment with at-a-glance metrics like Churn Risk and Competitive Gap scores. Track your overall market position and make data-driven decisions to improve it.</p>
+                    </div>
+                    <div class="feature-image">
+                        <img src="feature-strategic-metrics.png" alt="Cards showing Churn Risk Score, Competitive Gap Score, and Sentiment Benchmark">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="final-cta">
+            <div class="container">
+                <h2>Ready to Stop Guessing?</h2>
+                <p class="sub-heading">Join our private beta waitlist and be the first to turn scattered feedback into your most valuable asset.</p>
+                <form class="waitlist-form" action="https://gmail.us19.list-manage.com/subscribe/post?u=89d8840934c9b80d79a8aff66&amp;id=cf4140dae2&amp;f_id=00ecc2e1f0" method="post" target="_blank">
+                    <input type="email" name="EMAIL" placeholder="Enter your work email" required>
+                    
+                    <!-- MAILCHIMP: DO NOT REMOVE THIS OR YOUR FORM WILL BREAK -->
+                    <div style="position: absolute; left: -5000px;" aria-hidden="true">
+                        <input type="text" name="b_89d8840934c9b80d79a8aff66_cf4140dae2" tabindex="-1" value="">
+                    </div>
+                    
+                    <button type="submit" class="btn">Request Early Access</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container"><p>&copy; 2025 Deepfocal Inc. All rights reserved.</p></div>
+    </footer>
+</body>
+</html>
